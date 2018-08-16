@@ -1,5 +1,5 @@
 ### Introduction
-A ToolKit to perform a Gene-Based Association Study of GWAS (**GBASToolKit**) using VEGAS2<sup>1,2</sup> or MAGMA<sup>3</sup>. It comprises various scripts in Perl, Python, R, and BASH.
+**GBASToolKit**: a toolkit to perform gene-based association studies of your favourite GWAS using VEGAS2<sup>1,2</sup> or MAGMA<sup>3</sup>. It comprises various scripts in Perl, Python, R, and BASH.
 
 All scripts are annotated for debugging purposes - and future reference. The only scripts the user should edit are: 
 - the main job submission script `gbastoolkit.qsub.sh`, 
